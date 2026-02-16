@@ -1,0 +1,12 @@
+# Ignore DB passwords if any
+includes/database_connect.php
+
+# Ignore node_modules or old JS duplicates
+js purani/
+
+# Ignore big images (optional, properties images)
+img/properties/
+
+# OS files
+*.DS_Store
+Thumbs.db
